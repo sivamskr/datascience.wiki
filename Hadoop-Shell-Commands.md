@@ -1,3 +1,7 @@
 
 hdfs dfs -ls   
-         -mskdir
+          -mskdir
+
+
+hadoop fs -copyFromLocal  source  destination  inbuilt CRP Check   (put)
+          -copyToLocal    source  destination. inbuilt CRP Check   (Get)
