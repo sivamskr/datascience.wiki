@@ -12,5 +12,38 @@ Now what is the problem with this?
 Data ----> ETL(Data Preparation) ---> (organised data)  ---> Data Warehouse
 
 * RDBMS can work with only Structured data.Cannot work with semi structured - Unstructured
-* RDBMS has scale up architecture.
+* RDBMS has scale up architecture. Operations become complex with this.(Views/Joins) So they are not fit in big data scenarios.
+* Most optional for OLTP because of index. But when it comes to OLAP,
+
+
+
+# Big Data Technologies
+
+* NoSQL Database : Non relational - Distributed(data across machines) - horizontally scalable - schema free(no need to define the data model)
+  They don't have the concept of joins.
+    +Key value (index is the key) : ex Amazon shopping cart 
+    +Column family                : Data stored in columns.       : Cassandra
+    +Document                     : JSON data model               : MongoDB 
+    +Graph                        : stores data in nodes,edges    : Google Maps
+
+* Hadoop
+  open source distributed framework that can store and process big data.
+
+
+# Hadoop
+
+Approaches:
+* Distributes data on storage
+* Implemented on commodity hardware
+* Brings code to data. Normally we bring data to the code and run the code.
+
+Components
+* HDFS
+* Map Reduce (Programming model for processing data in HDFS)
+
+
+
+
+
+
 
