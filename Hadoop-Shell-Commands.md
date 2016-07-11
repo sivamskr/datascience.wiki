@@ -1,3 +1,3 @@
 
-hdfs dfs -ls
+hdfs dfs -ls   
          -mskdir
