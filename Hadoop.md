@@ -14,6 +14,6 @@ Hadoop Cluster : Group of machine connected
 
 
 
-* How code works on part of data as the machine has only part of data?
+* Whenever file stored on hadoop, it is split into chunks and How code works on part of data as the machine has only part of data?
 * How will the retrieval happen when we store some other data in the same block(separation)?
 
