@@ -21,9 +21,9 @@ Data ----> ETL(Data Preparation) ---> (organised data)  ---> Data Warehouse
 
 * NoSQL Database : Non relational - Distributed(data across machines) - horizontally scalable - schema free(no need to define the data model)
   They don't have the concept of joins.
-    +Key value (index is the key) : ex Amazon shopping cart 
-    +Column family                : Data stored in columns.       : Cassandra
-    +Document                     : JSON data model               : MongoDB 
+    +Key value (index is the key) : ex Amazon shopping cart       : Redis , Amazon S3     : Quick Login
+    +Column family                : Data stored in columns.       : Cassandra, HBase      : Sentiment Analysis
+    +Document                     : JSON data model               : MongoDB, CouchBase      
     +Graph                        : stores data in nodes,edges    : Google Maps
 
 * Hadoop
@@ -41,6 +41,9 @@ Components
 * HDFS
 * Map Reduce (Programming model for processing data in HDFS)
 
+Big Data Analytics :Analyzing the data and providing insights for a better decision on B2B, B2C 
+
+Batch Processing : Working on the existing data.
 
 
 
