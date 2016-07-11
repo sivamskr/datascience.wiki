@@ -48,3 +48,4 @@ yarn.xml         :
 
 
 
+To configure multiple data nodes, you need to modify the slaves file
