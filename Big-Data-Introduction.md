@@ -47,6 +47,16 @@ Batch Processing : Working on the existing data.
 
 
 
+Data Storage : HBase
+Data Integration : Sqoop, Flume
+Data Analysis   : Pig , Hive Mahout
+Data Orchestration : Zookeper
+
+
+Flume : Data Collection system used to move large files( log files) to Hadoop
+Sqoop : Data Collection system used RDBMS to Hadoop
+
+
 
 
 
