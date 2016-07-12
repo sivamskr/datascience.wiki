@@ -50,6 +50,11 @@ Task : Each thing of MR is called Task.
 
 
 Daemon Process:
-Job Tracker    : Job submissiob, Job Initiation, Job co-ordination , Job Monitoring , Job Scheduling
+Job Tracker    : Job submission, Job Initiation, Job co-ordination , Job Monitoring , Job Scheduling
 Task Tracker   : Job execution ; It is not executed on all nodes but
+
+
+
+
+
 
