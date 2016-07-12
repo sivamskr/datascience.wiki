@@ -1,6 +1,6 @@
-> import org.apache.hadoop.fs.Path;
-import org.apache.hadoop.io.*;
-import org.apache.hadoop.mapred.*;
+    import org.apache.hadoop.fs.Path;
+    import org.apache.hadoop.io.*;
+    import org.apache.hadoop.mapred.*;
 
 
 public class MaxTemperature
@@ -24,18 +24,22 @@ public class MaxTemperature
 	    JobClient.runJob(conf);
 	}
 }
-*******************************************************************************************************************************
-import  java.io.IOException;
-import org.apache.hadoop.io.IntWritable;
-import org.apache.hadoop.io.Text;
-import org.apache.hadoop.io.LongWritable;
-import org.apache.hadoop.mapred.*;
 
-public class MaxTemperatureMapper extends MapReduceBase implements Mapper <LongWritable, Text, Text, IntWritable> 
-{
+
+
+
+     import  java.io.IOException;
+     import org.apache.hadoop.io.IntWritable;
+     import org.apache.hadoop.io.Text;
+     import org.apache.hadoop.io.LongWritable;
+     import org.apache.hadoop.mapred.*;
+
+     public class MaxTemperatureMapper extends MapReduceBase implements
+                   Mapper <LongWritable, Text, Text, IntWritable> 
+     {
 	private static final int MISSING =9999;
-	public void map(LongWritable key, Text value, OutputCollector<Text, IntWritable> output, Reporter reporter)
-throws IOException {
+	public void map(LongWritable key, Text value, OutputCollector<Text, 
+                      IntWritable> output, Reporter reporter) throws IOException {
 		int airTemperature ;
 		String line =value.toString();
 		String year = line.substring(15,19);
@@ -54,18 +58,23 @@ throws IOException {
 			
 		}
 	}
-*******************************************************************************************************************************************
-import  java.io.IOException;
-import java.util.Iterator;
 
-import org.apache.hadoop.io.IntWritable;
-import org.apache.hadoop.io.Text;
-import org.apache.hadoop.mapred.*;
 
-public class MaxTemperatureReducer extends MapReduceBase implements Reducer <Text,IntWritable,Text,IntWritable>
-{
- public void reduce(Text key,Iterator <IntWritable> values,OutputCollector<Text, IntWritable> output, Reporter report)throws IOException
- {
+
+
+     import  java.io.IOException;
+     import java.util.Iterator;
+
+     import org.apache.hadoop.io.IntWritable;
+     import org.apache.hadoop.io.Text;
+     import org.apache.hadoop.mapred.*;
+
+     public class MaxTemperatureReducer extends MapReduceBase 
+                    implements Reducer <Text,IntWritable,Text,IntWritable>
+     {
+        public void reduce(Text key,Iterator <IntWritable> values,
+                  OutputCollector<Text, IntWritable> output, Reporter report)throws IOException
+      {
 	 int maxValue =Integer.MIN_VALUE;
 	 while(values.hasNext())
 	 {
@@ -74,7 +83,7 @@ public class MaxTemperatureReducer extends MapReduceBase implements Reducer <Tex
 	 }
 	 output.collect(key, new IntWritable(maxValue));
 	 
- }
+      }
 	
-}
+   }
 
