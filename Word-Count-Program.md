@@ -1,13 +1,13 @@
     package com.big.siva;
 
     import java.io.IOException;
-import java.util.*;
+    import java.util.*;
 
-import org.apache.hadoop.fs.Path;
-import org.apache.hadoop.io.*;
-import org.apache.hadoop.mapred.*;
+    import org.apache.hadoop.fs.Path;
+    import org.apache.hadoop.io.*;
+    import org.apache.hadoop.mapred.*;
 
-public class Wc {
+    public class Wc {
 	public static class Map extends MapReduceBase
 			implements
 			Mapper<LongWritable, Text, Text, IntWritable> {
